@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "timestamp": "20261221_222633",
+    "model": "openai-compatible:gemini-3.5-flash-lite",
+    "n_questions": 3,
+    "repeats": 1,
+    "max_retries": 3,
+    "token_usage": {
+      "calls": 15,
+      "input_tokens": 8780,
+      "output_tokens": 407
+    }
+  },
+  "summary": {
+    "baseline": {
+      "n": 3,
+      "accuracy": 1.0,
+      "first_attempt_exec_success": 1.0,
+      "first_attempt_correct": 1.0,
+      "first_attempt_failures": 0,
+      "recovered": 0,
+      "recovery_rate": null,
+      "silent_errors": 0,
+      "avg_retries": 0.0,
+      "avg_seconds": 4.013333333333333,
+      "by_dataset": {
+        "sales": 1.0
+      },
+      "by_difficulty": {
+        "easy": 1.0
+      }
+    },
+    "datapilot": {
+      "n": 3,
+      "accuracy": 1.0,
+      "first_attempt_exec_success": 1.0,
+      "first_attempt_correct": 1.0,
+      "first_attempt_failures": 0,
+      "recovered": 0,
+      "recovery_rate": null,
+      "silent_errors": 0,
+      "avg_retries": 0.0,
+      "avg_seconds": 9.22,
+      "by_dataset": {
+        "sales": 1.0
+      },
+      "by_difficulty": {
+        "easy": 1.0
+      }
+    }
+  },
+  "records": {
+    "baseline": [
+      {
+        "id": "S1",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "ok",
+        "correct": true,
+        "first_attempt_exec_ok": true,
+        "first_attempt_correct": true,
+        "attempts": 1,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": 1293188.52,
+        "truth": 1293188.52,
+        "error": null,
+        "last_error": null,
+        "seconds": 3.69,
+        "repeat": 0
+      },
+      {
+        "id": "S2",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "ok",
+        "correct": true,
+        "first_attempt_exec_ok": true,
+        "first_attempt_correct": true,
+        "attempts": 1,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": 179,
+        "truth": 179,
+        "error": null,
+        "last_error": null,
+        "seconds": 3.34,
+        "repeat": 0
+      },
+      {
+        "id": "S3",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "ok",
+        "correct": true,
+        "first_attempt_exec_ok": true,
+        "first_attempt_correct": true,
+        "attempts": 1,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": 5.41,
+        "truth": 5.41,
+        "error": null,
+        "last_error": null,
+        "seconds": 5.01,
+        "repeat": 0
+      }
+    ],
+    "datapilot": [
+      {
+        "id": "S1",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "ok",
+        "correct": true,
+        "first_attempt_exec_ok": true,
+        "first_attempt_correct": true,
+        "attempts": 1,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": 1293188.52,
+        "truth": 1293188.52,
+        "error": null,
+        "last_error": null,
+        "seconds": 6.95,
+        "repeat": 0
+      },
+      {
+        "id": "S2",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "ok",
+        "correct": true,
+        "first_attempt_exec_ok": true,
+        "first_attempt_correct": true,
+        "attempts": 1,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": 179,
+        "truth": 179,
+        "error": null,
+        "last_error": null,
+        "seconds": 8.96,
+        "repeat": 0
+      },
+      {
+        "id": "S3",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "ok",
+        "correct": true,
+        "first_attempt_exec_ok": true,
+        "first_attempt_correct": true,
+        "attempts": 1,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": 5.41,
+        "truth": 5.41,
+        "error": null,
+        "last_error": null,
+        "seconds": 11.75,
+        "repeat": 0
+      }
+    ]
+  }
+}

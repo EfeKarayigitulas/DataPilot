@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "timestamp": "20261221_214211",
+    "model": "openai-compatible:gemini-2.0-flash",
+    "n_questions": 3,
+    "repeats": 1,
+    "max_retries": 3,
+    "token_usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "summary": {
+    "baseline": {
+      "n": 3,
+      "accuracy": 0.0,
+      "first_attempt_exec_success": 0.0,
+      "first_attempt_correct": 0.0,
+      "first_attempt_failures": 3,
+      "recovered": 0,
+      "recovery_rate": 0.0,
+      "silent_errors": 0,
+      "avg_retries": 0.0,
+      "avg_seconds": 0.16666666666666666,
+      "by_dataset": {
+        "sales": 0.0
+      },
+      "by_difficulty": {
+        "easy": 0.0
+      }
+    },
+    "datapilot": {
+      "n": 3,
+      "accuracy": 0.0,
+      "first_attempt_exec_success": 0.0,
+      "first_attempt_correct": 0.0,
+      "first_attempt_failures": 3,
+      "recovered": 0,
+      "recovery_rate": 0.0,
+      "silent_errors": 0,
+      "avg_retries": 0.0,
+      "avg_seconds": 0.1366666666666667,
+      "by_dataset": {
+        "sales": 0.0
+      },
+      "by_difficulty": {
+        "easy": 0.0
+      }
+    }
+  },
+  "records": {
+    "baseline": [
+      {
+        "id": "S1",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "error",
+        "correct": false,
+        "first_attempt_exec_ok": false,
+        "first_attempt_correct": false,
+        "attempts": 0,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": null,
+        "truth": 1293188.52,
+        "error": "NotFoundError('Error code: 404')",
+        "last_error": null,
+        "seconds": 0.27,
+        "repeat": 0
+      },
+      {
+        "id": "S2",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "error",
+        "correct": false,
+        "first_attempt_exec_ok": false,
+        "first_attempt_correct": false,
+        "attempts": 0,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": null,
+        "truth": 179,
+        "error": "NotFoundError('Error code: 404')",
+        "last_error": null,
+        "seconds": 0.11,
+        "repeat": 0
+      },
+      {
+        "id": "S3",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "error",
+        "correct": false,
+        "first_attempt_exec_ok": false,
+        "first_attempt_correct": false,
+        "attempts": 0,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": null,
+        "truth": 5.41,
+        "error": "NotFoundError('Error code: 404')",
+        "last_error": null,
+        "seconds": 0.12,
+        "repeat": 0
+      }
+    ],
+    "datapilot": [
+      {
+        "id": "S1",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "error",
+        "correct": false,
+        "first_attempt_exec_ok": false,
+        "first_attempt_correct": false,
+        "attempts": 0,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": null,
+        "truth": 1293188.52,
+        "error": "NotFoundError('Error code: 404')",
+        "last_error": null,
+        "seconds": 0.17,
+        "repeat": 0
+      },
+      {
+        "id": "S2",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "error",
+        "correct": false,
+        "first_attempt_exec_ok": false,
+        "first_attempt_correct": false,
+        "attempts": 0,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": null,
+        "truth": 179,
+        "error": "NotFoundError('Error code: 404')",
+        "last_error": null,
+        "seconds": 0.13,
+        "repeat": 0
+      },
+      {
+        "id": "S3",
+        "dataset": "sales",
+        "difficulty": "easy",
+        "status": "error",
+        "correct": false,
+        "first_attempt_exec_ok": false,
+        "first_attempt_correct": false,
+        "attempts": 0,
+        "retries": 0,
+        "recovered": false,
+        "silent_error": false,
+        "result": null,
+        "truth": 5.41,
+        "error": "NotFoundError('Error code: 404')",
+        "last_error": null,
+        "seconds": 0.11,
+        "repeat": 0
+      }
+    ]
+  }
+}
